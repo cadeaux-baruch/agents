@@ -7,4 +7,4 @@
 <p align="center">Day 1: Hit a wall on and decided to regroup the next day.</p>
 <p align="center">Day 2: Lab completed. Iam enamored with the way that tools can be called</p>
 <h3 align="center">Lab four observations</h3>
-<p align="center">Had some issues withe pushover setup. They were resolved. Extended practice to be initiated in their own notebooks.</p>
+<p align="center">Had some issues with the pushover setup. They were resolved. Extended practice to be initiated in their own notebooks.</p>
