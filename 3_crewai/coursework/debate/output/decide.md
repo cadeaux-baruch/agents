@@ -1,0 +1,9 @@
+**The opposition is more convincing and wins the debate.**
+
+The proposition makes a strong case for fining merchants who sell vapes to children: merchants control whether they make the sale, so a fine targets conduct they can prevent. The opposition’s point that fines can become a cost of doing business supports stronger enforcement for repeat offenders, but it does not show that fines have no place. The proposition also makes a persuasive case for giving children practical help to quit rather than simply suspending or shaming them.
+
+The decisive issue is parental fines. The proposition argues that parents have a duty to supervise and intervene, but it does not explain why a fine is justified when a parent did not know about the vaping and could not reasonably have prevented it. The opposition identifies two concrete drawbacks: the same fine would hit poorer families harder, and children might become less willing to seek help if doing so could get their parents fined.
+
+The opposition also draws a useful distinction between providing cessation support and delivering it through detention. The proposition explains why structured help could benefit children, but it does not establish why a disciplinary setting would work better than counselling or confidential cessation programmes. The opposition’s concern that punishment could encourage secrecy matters because it could undermine the very support both sides want children to receive.
+
+Taken as a whole, the motion is less persuasive than the opposition’s approach: hold sellers accountable and help children quit without penalising families regardless of what parents knew or could reasonably do.

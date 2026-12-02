@@ -1,0 +1,11 @@
+I oppose the motion because it treats a public health problem as a punishment problem—and that will not solve youth vaping.
+
+First, fining parents is unfair and ineffective. Many parents do not know their child is vaping, because vapes are small, easy to hide, and often obtained through friends or online sources. Punishing parents for something they may not have caused or even known about does not make them better parents; it simply adds financial stress to families, especially poorer ones. A wealthy parent can pay the fine and move on. A struggling parent may be pushed further into hardship. That is not prevention—it is blame.
+
+Second, children who vape are often dealing with addiction, peer pressure, stress, or mental health issues. Sending them to “detention” frames them as offenders instead of young people who need help. If we want children to stop vaping, we should use health-based intervention: counselling, school support, confidential cessation programmes, and education. Support works better when children are honest. If vaping leads to punishment for them and fines for their parents, many will simply hide it more carefully.
+
+Third, merchants who illegally sell vapes to minors should absolutely face consequences—but simple fines are not enough and can become just a cost of doing business. The better approach is strong enforcement: licence suspension, loss of the right to sell vaping products, inspections, and prosecution for repeat offenders. The focus should be on stopping supply, not just collecting money after the harm is done.
+
+The motion sounds tough, but toughness is not the same as effectiveness. It risks punishing families, driving children into secrecy, and treating addiction like misbehaviour. A better policy would target illegal sellers aggressively while giving young people proper health support without stigma.
+
+Youth vaping is serious—but fines and detention are the wrong tools. We should choose prevention, treatment, and smart enforcement over punishment.
