@@ -74,7 +74,7 @@ def run_sandbox_python(filename: str) -> str:
         ],
         capture_output=True,
         text=True,
-        timeout=60,
+        timeout=75,
     )
     return result.stdout
 
